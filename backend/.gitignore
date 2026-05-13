@@ -1,0 +1,7 @@
+# backend/.gitignore
+venv/
+__pycache__/
+*.pyc
+.env
+clinicdesk.db
+*.db
